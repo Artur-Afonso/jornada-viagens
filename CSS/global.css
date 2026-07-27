@@ -43,7 +43,7 @@ body {
   color: (var(--text-primary-color));
 }
 
-.section {
+section {
   width: 312px;
   margin: 0 auto 88px;
 }
