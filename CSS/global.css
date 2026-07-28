@@ -43,7 +43,7 @@ body {
   color: (var(--text-primary-color));
 }
 
-.section {
+section {
   width: 312px;
   margin: 0 auto 88px;
 }
@@ -56,12 +56,13 @@ section.hero {
 .section-title {
   width: 280px;
   margin: 0 auto 32px;
+
 }
 
 .section-title h2 {
-  font-size: 28px;
-  font-weight: var(--title-weight);
+  font-size:28px ;
   margin: 0;
+  font-weight: var(--title-weight);
   text-align: center;
 }
 
@@ -88,12 +89,12 @@ section.hero {
 }
 
 @media screen and (min-width: 768px) {
-  .section {
+  section {
     width: 648px;
   }
 
   .section-title {
-    width: 100px;
+    width: 100%;
     margin: 0 auto 32px;
   }
 
