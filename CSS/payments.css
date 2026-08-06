@@ -7,11 +7,6 @@
   width: 100%;
 }
 
-.payments .content-container {
-  display: flex;
-  flex-direction: column;
-}
-
 .payments .content-container .image-gallery .image.first {
   background: url(../img/gallery1-mobile.png) no-repeat;
   background-size: cover;
@@ -54,11 +49,13 @@
 
 @media screen and (min-width: 1440px) {
   .payments .content-container {
-    flex-direction: row;
+    display: flex;
     justify-content: space-between;
   }
+
   .payments .content-container .image-gallery {
     width: 790px;
+    margin: 0;
   }
 
   .payments .content-container .text-content {
