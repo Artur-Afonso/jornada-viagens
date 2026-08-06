@@ -39,6 +39,10 @@
 }
 
 @media screen and (min-width: 1024px) {
+  .categories-cards {
+    gap: 28px;
+  }
+
   .categories-cards .card {
     width: 430px;
   }
@@ -49,6 +53,10 @@
 }
 
 @media screen and (min-width: 1440px) {
+  .categories-cards {
+    gap: 24px;
+  }
+
   .categories-cards .card {
     width: 280px;
   }
