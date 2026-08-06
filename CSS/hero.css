@@ -1,5 +1,6 @@
 .hero .hero-img,
-.bottom-hero .hero-img {
+.bottom-hero .hero-img,
+.travel-hero .hero-img {
   height: 400px;
   width: 100%;
 }
@@ -13,6 +14,12 @@
   background: url(../img/bg-bottom-hero-mobile.png) no-repeat;
   background-size: cover;
 }
+
+.travel-hero .hero-img{
+  background: url(../img/japan-bg-hero-tablet.png) no-repeat;
+  background-size: cover ;
+}
+
 .hero h2 {
   padding: 88px 24px;
   margin: 0;
