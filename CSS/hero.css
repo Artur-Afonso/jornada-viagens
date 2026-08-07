@@ -30,7 +30,7 @@
 }
 .travel-packages .hero-img {
   height: 460px;
-  background: url(../img/japan-bg-hero-tablet.png) no-repeat;
+  background: url(../img/travel-packages/japan-bg-hero-tablet.png) no-repeat;
   background-size: cover;
 }
 
@@ -90,7 +90,7 @@
 
   .travel-packages .hero-img {
     height: 620px;
-    background: url(../img/japan-bg-hero-tablet.png) no-repeat;
+    background: url(../img/travel-packages/japan-bg-hero-tablet.png) no-repeat;
     background-size: cover;
   }
 }
@@ -123,7 +123,7 @@
   }
 
   .travel-packages .hero-img {
-    background: url(../img/japan-bg-hero-desktop.png) no-repeat;
+    background: url(../img/travel-packages/japan-bg-hero-desktop.png) no-repeat;
     background-size: cover;
   }
 }
